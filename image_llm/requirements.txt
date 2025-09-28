@@ -1,0 +1,10 @@
+
+streamlit>=1.36
+openai
+python-dotenv
+langchain
+langchain_community
+pandas
+numpy
+plotly
+langchain-google-genai
